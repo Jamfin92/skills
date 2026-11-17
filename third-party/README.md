@@ -5,7 +5,7 @@ Skills written by other authors, vendored here so they can be installed from thi
 | Skill | Author | Upstream | Pinned commit | License |
 | --- | --- | --- | --- | --- |
 | [`security-audit`](cloudflare/security-audit/) | Cloudflare | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill/tree/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit) | [`c1c8a8c`](https://github.com/cloudflare/security-audit-skill/tree/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8) | MIT |
-| [`prototype`](emilkowalski/prototype/) | Emil Kowalski | [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/85e8e2363b713506e1d5b6e07a0eb2da66be1bc3/skills/prototype) | [`85e8e23`](https://github.com/emilkowalski/skills/tree/85e8e2363b713506e1d5b6e07a0eb2da66be1bc3) | MIT |
+| [`prototype`](emilkowalski/prototype/) | Emil Kowalski | [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/prototype) | [`64eb3de`](https://github.com/emilkowalski/skills/tree/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c) | MIT |
 
 ## Policy
 
