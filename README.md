@@ -29,6 +29,11 @@ idea per sentence, plain words, and consistent terminology — pragmatically to 
 
 **Command:** invoke it as `/ste` once the skill is installed.
 
+## Third-party skills
+
+Skills by other authors are vendored unmodified under [`third-party/`](third-party/), each with
+its upstream source, pinned commit, and license. See [`third-party/README.md`](third-party/README.md).
+
 ## Install
 
 Copy a skill folder into your Claude skills directory:
