@@ -1,0 +1,12 @@
+{
+  "name": "jamfin92-vendored",
+  "description": "Third-party Claude Code plugins vendored unmodified at pinned commits.",
+  "owner": { "name": "Jamfin92" },
+  "plugins": [
+    {
+      "name": "pstack",
+      "source": "./pstack",
+      "description": "Lauren Tan's pstack, vendored unmodified from cursor/plugins at ca782ed (plugin 0.15.48, pinned 2026-11-24). See pstack/SOURCE.md."
+    }
+  ]
+}

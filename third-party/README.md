@@ -6,6 +6,7 @@ Skills written by other authors, vendored here so they can be installed from thi
 | --- | --- | --- | --- | --- |
 | [`security-audit`](cloudflare/security-audit/) | Cloudflare | [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill/tree/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8/skills/security-audit) | [`c1c8a8c`](https://github.com/cloudflare/security-audit-skill/tree/c1c8a8c1471069fb0e188eeaff69b8e8db6564a8) | MIT |
 | [`prototype`](emilkowalski/prototype/) | Emil Kowalski | [emilkowalski/skills](https://github.com/emilkowalski/skills/tree/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c/skills/prototype) | [`64eb3de`](https://github.com/emilkowalski/skills/tree/64eb3deb9a5fbfa041faf783e0bc3fd635872e9c) | MIT |
+| [`pstack`](cursor/pstack/) (plugin, about 60 skills) | Lauren Tan / Cursor | [cursor/plugins](https://github.com/cursor/plugins/tree/ca782ed8b3c2c521cead8e1720d55c3a5dbf2347/harness/pstack/claude-code) | [`ca782ed`](https://github.com/cursor/plugins/tree/ca782ed8b3c2c521cead8e1720d55c3a5dbf2347) | MIT |
 
 ## Policy
 
