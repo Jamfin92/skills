@@ -6,7 +6,7 @@
     {
       "name": "pstack",
       "source": "./pstack",
-      "description": "Lauren Tan's pstack, vendored unmodified from cursor/plugins at ca782ed (plugin 0.15.48, pinned 2026-11-24). See pstack/SOURCE.md."
+      "description": "Lauren Tan's pstack, vendored unmodified from cursor/plugins at 559923e (plugin 0.15.51, pinned 2026-12-22). See pstack/SOURCE.md."
     }
   ]
 }

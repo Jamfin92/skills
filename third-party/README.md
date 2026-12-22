@@ -16,7 +16,7 @@ Each skill has one row. The vendored date and pinned commit come from the skill'
 
 | Skill | Upstream repo | Pinned commit | Vendored | License |
 | --- | --- | --- | --- | --- |
-| [`pstack`](cursor/pstack/) (plugin, about 60 skills) | [cursor/plugins](https://github.com/cursor/plugins/tree/ca782ed8b3c2c521cead8e1720d55c3a5dbf2347/harness/pstack/claude-code) | [`ca782ed`](https://github.com/cursor/plugins/tree/ca782ed8b3c2c521cead8e1720d55c3a5dbf2347) | 2026-11-24 | MIT |
+| [`pstack`](cursor/pstack/) (plugin, 60 skills) | [cursor/plugins](https://github.com/cursor/plugins/tree/559923e0c8236ab1ca43d0ccf56a634248053548/harness/pstack/claude-code) | [`559923e`](https://github.com/cursor/plugins/tree/559923e0c8236ab1ca43d0ccf56a634248053548) | 2026-12-22 | MIT |
 
 ### Emil Kowalski
 
@@ -37,3 +37,4 @@ Each skill has one row. The vendored date and pinned commit come from the skill'
 - Do not edit the upstream files in place.
 - To update a skill, re-vendor it from upstream at a new commit, then bump the pinned commit and
   vendored date in its `SOURCE.md` and in the table above.
+
