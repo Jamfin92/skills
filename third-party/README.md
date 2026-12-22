@@ -38,3 +38,17 @@ Each skill has one row. The vendored date and pinned commit come from the skill'
 - To update a skill, re-vendor it from upstream at a new commit, then bump the pinned commit and
   vendored date in its `SOURCE.md` and in the table above.
 
+## Pre-parse vetting gate
+
+Untrusted third-party skills and libraries must pass deterministic static checks **before** any AI
+agent parses their contents (preventing indirect prompt injection during review):
+
+1. Clone or unpack new third-party code into `~/Developer/quarantine/<pkg>`.
+2. Run the zero-leak static gate (emits only `PASS`/`FAIL`, rule IDs, and `file:line`; never echoes raw file content):
+   ```bash
+   python3 scripts/vet-third-party.py --target ~/Developer/quarantine/<pkg>
+   ```
+3. Only on `PASS` (`exit 0`) is a tree-hash receipt written to `~/.cache/skills-vet/receipts/`.
+   The Claude Code `PreToolUse` hook (`matcher: "Skill"`) and Grok `SessionStart` hook (`scripts/pre-parse-guard.py`)
+   verify skill receipts before loading skills, with zero hook overhead on normal code reads or shell commands.
+4. `link-skills.sh` and `.git/hooks/pre-commit` automatically enforce `vet-third-party.py` before linking or committing.
