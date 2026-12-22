@@ -29,6 +29,21 @@ idea per sentence, plain words, and consistent terminology — pragmatically to 
 
 **Command:** invoke it as `/ste` once the skill is installed.
 
+### `layers` — Layered package graphs that keep code from becoming spaghetti
+
+Force a **layered package graph**: every package sits in a layer, and dependencies
+may only point to the same layer or a lower one. Use it to design a package layout
+before writing code, review architecture, untangle LLM-generated or legacy code,
+or check a dependency graph. The skill flags **layer inversions**, **cycles**,
+catch-all packages named `core` or `common`, and suspicious edges that still pass
+the layer check, then iterates until the layering and the dependencies make sense.
+Works in any language; a text table or Mermaid diagram is enough.
+
+- Skill: [`layers/SKILL.md`](layers/SKILL.md)
+- References: [`layers/references/`](layers/references/) — graph formats, review checklist, source
+
+**Command:** invoke it as `/layers` once the skill is installed.
+
 ## Third-party skills
 
 Skills by other authors are vendored unmodified under [`third-party/`](third-party/), each with
@@ -52,6 +67,13 @@ The `ux` skill was built from the "6 Psychology Principles Behind Great UX" caro
 [@vistawebltd](https://www.tiktok.com/@vistawebltd). The underlying principles are
 long-established published research (Hick and Hyman, the Gestalt school, von Restorff,
 Ebbinghaus, Sweller); the expanded guidance, examples, and checklist are original.
+
+The `layers` skill was built from a post by Matt
+([@tantaman](https://x.com/tantaman)) on layered package graphs:
+[https://x.com/tantaman/status/2135392044642365885](https://x.com/tantaman/status/2135392044642365885).
+The example graph is from his SQLite rewrite,
+[tantaman/sqlite-mvcc](https://github.com/tantaman/sqlite-mvcc). The procedure,
+checklist, and graph formats are original.
 
 ## Copyright
 
